@@ -1,5 +1,29 @@
 [
   {
+    "agency": "MOODYS",
+    "entity": "Motion Bondco DAC",
+    "country": "IRELAND",
+    "oldR": "",
+    "newR": "Caa3",
+    "action": "downgrade",
+    "date": "2026-11-27",
+    "headline": "Moody's downgrades Motion Bondco DAC to Caa3",
+    "url": "",
+    "id": "ERP-MOODYS-635400KFD3IETNQLA755-2026-11-27"
+  },
+  {
+    "agency": "SP",
+    "entity": "Yorkshire Water Finance Plc",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "BBB+",
+    "action": "downgrade",
+    "date": "2026-11-27",
+    "headline": "S&P downgrades Yorkshire Water Finance Plc to BBB+",
+    "url": "",
+    "id": "ERP-SP-213800O8BDOGHJMTCP32-2026-11-27"
+  },
+  {
     "agency": "SP",
     "entity": "Jaguar Land Rover Automotive PLC",
     "country": "UNITED KINGDOM",
@@ -46,29 +70,5 @@
     "headline": "Moody's downgrades Motion Bondco DAC to Caa3",
     "url": "",
     "id": "ERP-MOODYS-635400KFD3IETNQLA755-2026-11-25"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Tronox Holdings Plc",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "Caa2",
-    "action": "downgrade",
-    "date": "2026-11-24",
-    "headline": "Moody's downgrades Tronox Holdings Plc to Caa2",
-    "url": "",
-    "id": "ERP-MOODYS-549300NRVC84SGJSXV06-2026-11-24"
-  },
-  {
-    "agency": "SP",
-    "entity": "Aragvi Finance International DAC",
-    "country": "IRELAND",
-    "oldR": "",
-    "newR": "CCC-",
-    "action": "downgrade",
-    "date": "2026-11-24",
-    "headline": "S&P downgrades Aragvi Finance International DAC to CCC-",
-    "url": "",
-    "id": "ERP-SP-635400VKAYT1VT6VBF50-2026-11-24"
   }
 ]
