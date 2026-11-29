@@ -34,41 +34,5 @@
     "headline": "S&P downgrades Jaguar Land Rover Automotive PLC to BB+",
     "url": "",
     "id": "ERP-SP-529900L73GEWN1O5NH84-2026-11-26"
-  },
-  {
-    "agency": "SP",
-    "entity": "Global Auto Holdings (Topco) Ltd.",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "B",
-    "action": "downgrade",
-    "date": "2026-11-25",
-    "headline": "S&P downgrades Global Auto Holdings (Topco) Ltd. to B",
-    "url": "",
-    "id": "ERP-SP-2549005ZCPZVQV89N385-2026-11-25"
-  },
-  {
-    "agency": "SP",
-    "entity": "Global Auto Holdings Ltd.",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "B-",
-    "action": "downgrade",
-    "date": "2026-11-25",
-    "headline": "S&P downgrades Global Auto Holdings Ltd. to B-",
-    "url": "",
-    "id": "ERP-SP-984500ADEF1BB0584352-2026-11-25"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Motion Bondco DAC",
-    "country": "IRELAND",
-    "oldR": "",
-    "newR": "Caa3",
-    "action": "downgrade",
-    "date": "2026-11-25",
-    "headline": "Moody's downgrades Motion Bondco DAC to Caa3",
-    "url": "",
-    "id": "ERP-MOODYS-635400KFD3IETNQLA755-2026-11-25"
   }
 ]
