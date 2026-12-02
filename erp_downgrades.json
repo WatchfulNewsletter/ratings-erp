@@ -1,26 +1,14 @@
 [
   {
     "agency": "MOODYS",
-    "entity": "Motion Bondco DAC",
-    "country": "IRELAND",
-    "oldR": "",
-    "newR": "Caa3",
-    "action": "downgrade",
-    "date": "2026-11-27",
-    "headline": "Moody's downgrades Motion Bondco DAC to Caa3",
-    "url": "",
-    "id": "ERP-MOODYS-635400KFD3IETNQLA755-2026-11-27"
-  },
-  {
-    "agency": "SP",
-    "entity": "Yorkshire Water Finance Plc",
+    "entity": "SIG plc",
     "country": "UNITED KINGDOM",
     "oldR": "",
-    "newR": "BBB+",
+    "newR": "Caa1",
     "action": "downgrade",
-    "date": "2026-11-27",
-    "headline": "S&P downgrades Yorkshire Water Finance Plc to BBB+",
+    "date": "2026-11-30",
+    "headline": "Moody's downgrades SIG plc to Caa1",
     "url": "",
-    "id": "ERP-SP-213800O8BDOGHJMTCP32-2026-11-27"
+    "id": "ERP-MOODYS-213800VDC1BKJEZ8PV53-2026-11-30"
   }
 ]
