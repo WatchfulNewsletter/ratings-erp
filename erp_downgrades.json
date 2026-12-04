@@ -1,14 +1,26 @@
 [
   {
-    "agency": "MOODYS",
-    "entity": "SIG plc",
+    "agency": "SP",
+    "entity": "Aragvi Finance International DAC",
+    "country": "IRELAND",
+    "oldR": "",
+    "newR": "D",
+    "action": "downgrade",
+    "date": "2026-12-03",
+    "headline": "S&P downgrades Aragvi Finance International DAC to D",
+    "url": "",
+    "id": "ERP-SP-635400VKAYT1VT6VBF50-2026-12-03"
+  },
+  {
+    "agency": "SP",
+    "entity": "Valaris Limited",
     "country": "UNITED KINGDOM",
     "oldR": "",
-    "newR": "Caa1",
+    "newR": "B-",
     "action": "downgrade",
-    "date": "2026-11-30",
-    "headline": "Moody's downgrades SIG plc to Caa1",
+    "date": "2026-12-01",
+    "headline": "S&P downgrades Valaris Limited to B-",
     "url": "",
-    "id": "ERP-MOODYS-213800VDC1BKJEZ8PV53-2026-11-30"
+    "id": "ERP-SP-5299008BQ9IREYWBTS30-2026-12-01"
   }
 ]
