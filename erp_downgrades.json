@@ -1,6 +1,30 @@
 [
   {
     "agency": "SP",
+    "entity": "T&L Holdco Ltd",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "CCC+",
+    "action": "downgrade",
+    "date": "2026-12-04",
+    "headline": "S&P downgrades T&L Holdco Ltd to CCC+",
+    "url": "",
+    "id": "ERP-SP-T&L Holdco Ltd-2026-12-04"
+  },
+  {
+    "agency": "SP",
+    "entity": "TVL Finance PLC",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "CCC+",
+    "action": "downgrade",
+    "date": "2026-12-04",
+    "headline": "S&P downgrades TVL Finance PLC to CCC+",
+    "url": "",
+    "id": "ERP-SP-549300DUQXE7VXG8YA50-2026-12-04"
+  },
+  {
+    "agency": "SP",
     "entity": "Aragvi Finance International DAC",
     "country": "IRELAND",
     "oldR": "",
@@ -10,17 +34,5 @@
     "headline": "S&P downgrades Aragvi Finance International DAC to D",
     "url": "",
     "id": "ERP-SP-635400VKAYT1VT6VBF50-2026-12-03"
-  },
-  {
-    "agency": "SP",
-    "entity": "Valaris Limited",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "B-",
-    "action": "downgrade",
-    "date": "2026-12-01",
-    "headline": "S&P downgrades Valaris Limited to B-",
-    "url": "",
-    "id": "ERP-SP-5299008BQ9IREYWBTS30-2026-12-01"
   }
 ]
