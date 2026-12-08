@@ -1,26 +1,26 @@
 [
   {
-    "agency": "SP",
-    "entity": "T&L Holdco Ltd",
-    "country": "UNITED KINGDOM",
+    "agency": "MOODYS",
+    "entity": "Flutter Entertainment plc",
+    "country": "IRELAND",
     "oldR": "",
-    "newR": "CCC+",
+    "newR": "Ba2",
     "action": "downgrade",
-    "date": "2026-12-04",
-    "headline": "S&P downgrades T&L Holdco Ltd to CCC+",
+    "date": "2026-12-07",
+    "headline": "Moody's downgrades Flutter Entertainment plc to Ba2",
     "url": "",
-    "id": "ERP-SP-T&L Holdco Ltd-2026-12-04"
+    "id": "ERP-MOODYS-635400EG4YIJLJMZJ782-2026-12-07"
   },
   {
-    "agency": "SP",
-    "entity": "TVL Finance PLC",
-    "country": "UNITED KINGDOM",
+    "agency": "MOODYS",
+    "entity": "Flutter Treasury DAC",
+    "country": "IRELAND",
     "oldR": "",
-    "newR": "CCC+",
+    "newR": "Ba2",
     "action": "downgrade",
-    "date": "2026-12-04",
-    "headline": "S&P downgrades TVL Finance PLC to CCC+",
+    "date": "2026-12-07",
+    "headline": "Moody's downgrades Flutter Treasury DAC to Ba2",
     "url": "",
-    "id": "ERP-SP-549300DUQXE7VXG8YA50-2026-12-04"
+    "id": "ERP-MOODYS-635400JE8VLL9UFVIC38-2026-12-07"
   }
 ]
