@@ -1,5 +1,17 @@
 [
   {
+    "agency": "SP",
+    "entity": "Future plc",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "BB",
+    "action": "downgrade",
+    "date": "2026-12-10",
+    "headline": "S&P downgrades Future plc to BB",
+    "url": "",
+    "id": "ERP-SP-213800K2581YRLEXV353-2026-12-10"
+  },
+  {
     "agency": "FITCH",
     "entity": "Sisecam UK plc",
     "country": "UNITED KINGDOM",
@@ -10,29 +22,5 @@
     "headline": "Fitch downgrades Sisecam UK plc to B-",
     "url": "",
     "id": "ERP-FITCH-789000T82YRLMLUOC889-2026-12-09"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Flutter Entertainment plc",
-    "country": "IRELAND",
-    "oldR": "",
-    "newR": "Ba2",
-    "action": "downgrade",
-    "date": "2026-12-07",
-    "headline": "Moody's downgrades Flutter Entertainment plc to Ba2",
-    "url": "",
-    "id": "ERP-MOODYS-635400EG4YIJLJMZJ782-2026-12-07"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Flutter Treasury DAC",
-    "country": "IRELAND",
-    "oldR": "",
-    "newR": "Ba2",
-    "action": "downgrade",
-    "date": "2026-12-07",
-    "headline": "Moody's downgrades Flutter Treasury DAC to Ba2",
-    "url": "",
-    "id": "ERP-MOODYS-635400JE8VLL9UFVIC38-2026-12-07"
   }
 ]
