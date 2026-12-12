@@ -1,5 +1,29 @@
 [
   {
+    "agency": "OTHER",
+    "entity": "Aviva Insurance Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "A",
+    "action": "downgrade",
+    "date": "2026-12-11",
+    "headline": "A rating agency downgrades Aviva Insurance Limited to A",
+    "url": "",
+    "id": "ERP-OTHER-549300YEYDFL99EJ7G81-2026-12-11"
+  },
+  {
+    "agency": "FITCH",
+    "entity": "Apex Group Treasury Limited",
+    "country": "IRELAND",
+    "oldR": "",
+    "newR": "B",
+    "action": "downgrade",
+    "date": "2026-12-11",
+    "headline": "Fitch downgrades Apex Group Treasury Limited to B",
+    "url": "",
+    "id": "ERP-FITCH-254900P712DX6L6ALR57-2026-12-11"
+  },
+  {
     "agency": "SP",
     "entity": "Future plc",
     "country": "UNITED KINGDOM",
