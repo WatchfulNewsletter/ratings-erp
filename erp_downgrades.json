@@ -1,5 +1,17 @@
 [
   {
+    "agency": "SP",
+    "entity": "Inmarsat Global Ltd.",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B",
+    "action": "downgrade",
+    "date": "2026-12-12",
+    "headline": "S&P downgrades Inmarsat Global Ltd. to B",
+    "url": "",
+    "id": "ERP-SP-213800VJ993Q1PHLWA97-2026-12-12"
+  },
+  {
     "agency": "OTHER",
     "entity": "Aviva Insurance Limited",
     "country": "UNITED KINGDOM",
@@ -10,6 +22,30 @@
     "headline": "A rating agency downgrades Aviva Insurance Limited to A",
     "url": "",
     "id": "ERP-OTHER-549300YEYDFL99EJ7G81-2026-12-11"
+  },
+  {
+    "agency": "SP",
+    "entity": "Purmo Group Holdco (UK) Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B-",
+    "action": "downgrade",
+    "date": "2026-12-11",
+    "headline": "S&P downgrades Purmo Group Holdco (UK) Limited to B-",
+    "url": "",
+    "id": "ERP-SP-984500FFFEEBB2C1WL90-2026-12-11"
+  },
+  {
+    "agency": "SP",
+    "entity": "Purmo Group Finco (UK) Plc",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B-",
+    "action": "downgrade",
+    "date": "2026-12-11",
+    "headline": "S&P downgrades Purmo Group Finco (UK) Plc to B-",
+    "url": "",
+    "id": "ERP-SP-984500555ED7B8666028-2026-12-11"
   },
   {
     "agency": "FITCH",
@@ -34,17 +70,5 @@
     "headline": "S&P downgrades Future plc to BB",
     "url": "",
     "id": "ERP-SP-213800K2581YRLEXV353-2026-12-10"
-  },
-  {
-    "agency": "FITCH",
-    "entity": "Sisecam UK plc",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "B-",
-    "action": "downgrade",
-    "date": "2026-12-09",
-    "headline": "Fitch downgrades Sisecam UK plc to B-",
-    "url": "",
-    "id": "ERP-FITCH-789000T82YRLMLUOC889-2026-12-09"
   }
 ]
