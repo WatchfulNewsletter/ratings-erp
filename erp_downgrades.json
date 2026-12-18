@@ -1,5 +1,77 @@
 [
   {
+    "agency": "SP",
+    "entity": "Motability Operations Group plc",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "BBB+",
+    "action": "downgrade",
+    "date": "2026-12-17",
+    "headline": "S&P downgrades Motability Operations Group plc to BBB+",
+    "url": "",
+    "id": "ERP-SP-AZ3NL8JCZDCNUXFWI720-2026-12-17"
+  },
+  {
+    "agency": "MOODYS",
+    "entity": "Paysafe Holdings UK Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B3",
+    "action": "downgrade",
+    "date": "2026-12-17",
+    "headline": "Moody's downgrades Paysafe Holdings UK Limited to B3",
+    "url": "",
+    "id": "ERP-MOODYS-5493007RT0QFX4ALYT27-2026-12-17"
+  },
+  {
+    "agency": "MOODYS",
+    "entity": "Paysafe Group Holdings II Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B3",
+    "action": "downgrade",
+    "date": "2026-12-17",
+    "headline": "Moody's downgrades Paysafe Group Holdings II Limited to B3",
+    "url": "",
+    "id": "ERP-MOODYS-5493000NMASMTER1W015-2026-12-17"
+  },
+  {
+    "agency": "MOODYS",
+    "entity": "Paysafe Finance PLC",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B3",
+    "action": "downgrade",
+    "date": "2026-12-17",
+    "headline": "Moody's downgrades Paysafe Finance PLC to B3",
+    "url": "",
+    "id": "ERP-MOODYS-894500TDMZ4S0F5X0Z61-2026-12-17"
+  },
+  {
+    "agency": "MOODYS",
+    "entity": "AAG FH UK plc",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "Caa1",
+    "action": "downgrade",
+    "date": "2026-12-16",
+    "headline": "Moody's downgrades AAG FH UK plc to Caa1",
+    "url": "",
+    "id": "ERP-MOODYS-98450091563BF7M9DC47-2026-12-16"
+  },
+  {
+    "agency": "MOODYS",
+    "entity": "Global Auto Holdings (TopCo) Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "B2",
+    "action": "downgrade",
+    "date": "2026-12-16",
+    "headline": "Moody's downgrades Global Auto Holdings (TopCo) Limited to B2",
+    "url": "",
+    "id": "ERP-MOODYS-Global Auto Holdings (TopCo) Limited-2026-12-16"
+  },
+  {
     "agency": "MOODYS",
     "entity": "Future plc",
     "country": "UNITED KINGDOM",
