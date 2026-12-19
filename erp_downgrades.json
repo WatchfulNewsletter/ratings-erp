@@ -70,29 +70,5 @@
     "headline": "Moody's downgrades Global Auto Holdings (TopCo) Limited to B2",
     "url": "",
     "id": "ERP-MOODYS-Global Auto Holdings (TopCo) Limited-2026-12-16"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Future plc",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "Ba3",
-    "action": "downgrade",
-    "date": "2026-12-15",
-    "headline": "Moody's downgrades Future plc to Ba3",
-    "url": "",
-    "id": "ERP-MOODYS-213800K2581YRLEXV353-2026-12-15"
-  },
-  {
-    "agency": "SP",
-    "entity": "Merlin Entertainments Group U.S. Holdings Inc.",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "CCC+",
-    "action": "downgrade",
-    "date": "2026-12-15",
-    "headline": "S&P downgrades Merlin Entertainments Group U.S. Holdings Inc. to CCC+",
-    "url": "",
-    "id": "ERP-SP-549300HBQPPKS1187K54-2026-12-15"
   }
 ]
