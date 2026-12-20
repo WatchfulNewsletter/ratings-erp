@@ -46,29 +46,5 @@
     "headline": "Moody's downgrades Paysafe Finance PLC to B3",
     "url": "",
     "id": "ERP-MOODYS-894500TDMZ4S0F5X0Z61-2026-12-17"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "AAG FH UK plc",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "Caa1",
-    "action": "downgrade",
-    "date": "2026-12-16",
-    "headline": "Moody's downgrades AAG FH UK plc to Caa1",
-    "url": "",
-    "id": "ERP-MOODYS-98450091563BF7M9DC47-2026-12-16"
-  },
-  {
-    "agency": "MOODYS",
-    "entity": "Global Auto Holdings (TopCo) Limited",
-    "country": "UNITED KINGDOM",
-    "oldR": "",
-    "newR": "B2",
-    "action": "downgrade",
-    "date": "2026-12-16",
-    "headline": "Moody's downgrades Global Auto Holdings (TopCo) Limited to B2",
-    "url": "",
-    "id": "ERP-MOODYS-Global Auto Holdings (TopCo) Limited-2026-12-16"
   }
 ]
