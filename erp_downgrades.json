@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "agency": "MOODYS",
+    "entity": "Toro Private Holdings II, Limited",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "D-PD",
+    "action": "downgrade",
+    "date": "2026-12-30",
+    "headline": "Moody's downgrades Toro Private Holdings II, Limited to D-PD",
+    "url": "",
+    "id": "ERP-MOODYS-Toro Private Holdings II, Limited-2026-12-30"
+  },
+  {
+    "agency": "SP",
+    "entity": "Travelport Technology Ltd.",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "SD",
+    "action": "downgrade",
+    "date": "2026-12-30",
+    "headline": "S&P downgrades Travelport Technology Ltd. to SD",
+    "url": "",
+    "id": "ERP-SP-Travelport Technology Ltd.-2026-12-30"
+  },
+  {
+    "agency": "SP",
+    "entity": "Toro Private Holdings I, Ltd",
+    "country": "UNITED KINGDOM",
+    "oldR": "",
+    "newR": "SD",
+    "action": "downgrade",
+    "date": "2026-12-30",
+    "headline": "S&P downgrades Toro Private Holdings I, Ltd to SD",
+    "url": "",
+    "id": "ERP-SP-Toro Private Holdings I, Ltd-2026-12-30"
+  }
+]
